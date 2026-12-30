@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6522090783835780362
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7375714070066526157}
+  - component: {fileID: 1554587587907878833}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7375714070066526157
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6522090783835780362}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.01127, y: 0.35563, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1554587587907878833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6522090783835780362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3935b8febe5f5a74394550e2caadac39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  bgmSource: {fileID: 0}
+  sfxSource: {fileID: 0}
+  bgmVolume: 0.4
+  sfxVolume: 1
+  menuBgm: {fileID: 8300000, guid: d652a0c4d4b9624449d7bc7240dde482, type: 3}
+  gameplayBgm: {fileID: 8300000, guid: 751bdedb1da46414bbe4cd7999fee937, type: 3}
+  buttonClick: {fileID: 8300000, guid: ef5c8dd5dcaa1e44984805f494f9a750, type: 3}
+  blockPickup: {fileID: 8300000, guid: 933ee18acc520574d9b73dd53c37f399, type: 3}
+  blockPlace: {fileID: 8300000, guid: ef1dc8743bd59344a8a71e66adff42e8, type: 3}
+  blockInvalid: {fileID: 8300000, guid: 7a0c4a0939d4ae845b10b5f09fd7be96, type: 3}
+  lineClear: {fileID: 8300000, guid: 4c5f8a7291bcc3345a70d0baae1e720b, type: 3}
+  comboClear: {fileID: 8300000, guid: b082b35a4c72f344fb405ae7d92b9af5, type: 3}
+  colorBonus: {fileID: 8300000, guid: 0886cea1255fea74d92632bb239f31bd, type: 3}
+  colorUnlock: {fileID: 8300000, guid: dbd3ff03f9143f64aa0c7d465501ded3, type: 3}
+  newShapes: {fileID: 8300000, guid: c0ba89bbc67c727408aa149dd4dcd0d1, type: 3}
+  gameOver: {fileID: 8300000, guid: 616c956a6fe2607478100c787cca2ff6, type: 3}
+  newBestScore: {fileID: 8300000, guid: 3126fe22d48ab314bbb804fa5251a8bc, type: 3}
